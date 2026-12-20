@@ -8,9 +8,14 @@
 
 I write Python backends and Telegram apps. My main project is **SchoolPro**, an exam-prep platform I've been building and maintaining since May 2025.
 
-[Email](mailto:kbelakov88@gmail.com) · [Projects](#projects) · [Stack](#stack) · [Activity](#github-activity) · [Enable animation](README.md)
+[Email](mailto:kbelakov88@gmail.com) · [Telegram](https://t.me/keysheero) · [Projects](#projects) · [Stack](#stack) · [Activity](#github-activity) · [Enable animation](README.md)
 
 Open to remote work and relocation. Russian C2 · English B2.
+
+<p>
+  <a href="resume/Kirill_Belyakov_Resume_EN.pdf"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/resume-en-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/resume-en-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/resume-en-light.svg"><img src="assets/resume-en.svg" width="49%" alt="Resume in English (PDF)"></picture></a>
+  <a href="resume/Kirill_Belyakov_Resume_RU.pdf"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/resume-ru-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/resume-ru-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/resume-ru-light.svg"><img src="assets/resume-ru.svg" width="49%" alt="Резюме на русском (PDF)"></picture></a>
+</p>
 
 ## Projects
 

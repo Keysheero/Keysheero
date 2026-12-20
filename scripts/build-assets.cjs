@@ -113,7 +113,22 @@ function flow(mobile,p,isStatic) {
   return {w,h,body,motion,title:'SchoolPro request flow',desc:'A Telegram event passes through role middleware with Redis caching, domain services, and SQLAlchemy to PostgreSQL. This is an architectural illustration, not live traffic.'};
 }
 
+function resume(lang, mobile, p) {
+  const w = mobile ? 300 : 490, h = mobile ? 112 : 96;
+  const [label, detail, title] = { en: ['Resume', 'English · PDF', 'Resume in English (PDF)'], ru: ['Резюме', 'Русский · PDF', 'Резюме на русском (PDF)'] }[lang];
+  const ix = mobile ? 22 : 28, iy = h/2 - 20, tx = mobile ? 72 : 84;
+  let body = `<g fill="none" stroke="${p.accent}" stroke-width="1.8" stroke-linejoin="round"><path d="M${ix} ${iy}h20l12 12v28h-32zM${ix+20} ${iy}v12h12M${ix+7} ${iy+20}h18M${ix+7} ${iy+27}h18M${ix+7} ${iy+34}h11"/></g>`;
+  body += t(tx, h/2 - 2, label, mobile ? 33 : 26, 'bold');
+  body += t(tx, h/2 + (mobile ? 28 : 23), detail, mobile ? 23 : 16, 'muted');
+  if (!mobile) body += `<path d="M${w-52} ${h/2}h22m-8-8 8 8-8 8" fill="none" stroke="${p.accent}" stroke-width="2"/>`;
+  return { w, h, body, title, desc: 'Link to the one-page PDF resume of Kirill Belyakov.' };
+}
+
 for(const [theme,p] of Object.entries(palettes))for(const mobile of [false,true]) {
+  for(const lang of ['en','ru']) {
+    const r=resume(lang,mobile,p);
+    svg(`resume-${lang}${mobile?'-mobile':''}${theme==='light'?'-light':''}`,r.w,r.h,r.title,r.desc,p,r.body);
+  }
   for(const [id,draw,animated] of [['hero',hero,true],['proof',proof,false],['activity',chart,false],['flow',flow,true]]) {
     for(const isStatic of animated?[false,true]:[false]) {
       const name=id+(mobile?'-mobile':'')+(theme==='light'?'-light':'')+(isStatic?'-static':'');
