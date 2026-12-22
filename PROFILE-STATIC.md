@@ -81,7 +81,7 @@ The repositories are private: client work and commercial projects. I can discuss
     <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/activity-mobile-light.svg">
     <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-    <img src="assets/activity.svg" width="100%" alt="GitHub activity: 384 contributions on 59 active days, 2025-12-22 to 2026-12-21. Updated 2026-12-21.">
+    <img src="assets/activity.svg" width="100%" alt="GitHub activity: 383 contributions on 58 active days, 2025-12-23 to 2026-12-22. Updated 2026-12-22.">
   </picture>
 </a>
 
